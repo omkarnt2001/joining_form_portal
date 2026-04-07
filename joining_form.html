@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FULL JOINING FORM</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; }
+        .container { max-width: 800px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+        h2 { color: #2b6cb0; }
+        h3 { color: #2b6cb0; margin-top: 20px; }
+        input, textarea { width: 100%; padding: 6px; margin-bottom: 10px; }
+        button { background: #2b6cb0; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #1a4d8f; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>FULL JOINING FORM</h2>
+    <form method="POST" action="/generate">
+
+        <h3>Personal</h3>
+        Name: <input name="NAME"><br>
+        Father: <input name="FATHER"><br>
+        Corr Address: <input name="CORR_ADDRESS"><br>
+        Perm Address: <input name="PERM_ADDRESS"><br>
+        Phone: <input name="PHONE"><br>
+        Mobile: <input name="MOBILE"><br>
+        Email: <input name="EMAIL"><br>
+        DOB: <input name="DOB"><br>
+        Marital: <input name="MARITAL"><br>
+        PAN: <input name="PAN"><br>
+        Blood: <input name="BLOOD"><br>
+
+        <h3>Emergency Contact</h3>
+        Name: <input name="EMERGENCY_NAME"><br>
+        Relation: <input name="EMERGENCY_REL"><br>
+        Contact No: <input name="EMERGENCY_CONTACT"><br>
+
+        <h3>Education 1</h3>
+        Degree: <input name="DEGREE"><br>
+        University: <input name="UNIVERSITY"><br>
+        From: <input name="EDU_FROM"><br>
+        To: <input name="EDU_TO"><br>
+        %: <input name="PERCENT"><br>
+        Spec: <input name="SPEC"><br>
+
+        <!-- Education 2 & 3 -->
+        Degree1: <input name="DEGREE1"><br>
+        University1: <input name="UNIVERSITY1"><br>
+        From1: <input name="EDU_FROM1"><br>
+        To1: <input name="EDU_TO1"><br>
+        %1: <input name="PERCENT1"><br>
+        Spec1: <input name="SPEC1"><br>
+
+        Degree2: <input name="DEGREE2"><br>
+        University2: <input name="UNIVERSITY2"><br>
+        From2: <input name="EDU_FROM2"><br>
+        To2: <input name="EDU_TO2"><br>
+        %2: <input name="PERCENT2"><br>
+        Spec2: <input name="SPEC2"><br>
+
+        <h3>Employment</h3>
+        C1: <input name="C1"> D1: <input name="D1"> F1: <input name="F1"> T1: <input name="T1"> CTC1: <input name="CTC1"><br>
+        C2: <input name="C2"> D2: <input name="D2"> F2: <input name="F2"> T2: <input name="T2"> CTC2: <input name="CTC2"><br>
+        C3: <input name="C3"> D3: <input name="D3"> F3: <input name="F3"> T3: <input name="T3"> CTC3: <input name="CTC3"><br>
+
+        <h3>Family</h3>
+        Name1: <input name="FAM1"> Rel1: <input name="REL1"> Occ1: <input name="OCC1"> DOB1: <input name="DOB1"><br>
+        Name2: <input name="FAM2"> Rel2: <input name="REL2"> Occ2: <input name="OCC2"> DOB2: <input name="DOB2"><br>
+        Name3: <input name="FAM3"> Rel3: <input name="REL3"> Occ3: <input name="OCC3"> DOB3: <input name="DOB3"><br>
+        Name4: <input name="FAM4"> Rel4: <input name="REL4"> Occ4: <input name="OCC4"> DOB4: <input name="DOB4"><br>
+        Name5: <input name="FAM5"> Rel5: <input name="REL5"> Occ5: <input name="OCC5"> DOB5: <input name="DOB5"><br>
+
+        <h3>Office References</h3>
+        Name: <input name="OFF_NAME"><br>
+        Organization: <input name="OFF_ORG"><br>
+        Designation: <input name="OFF_DESG"><br>
+        Contact: <input name="OFF_CONTACT"><br>
+
+        <h3>Professional References</h3>
+        Name: <input name="PROF_NAME"><br>
+        Organization: <input name="PROF_ORG"><br>
+        Designation: <input name="PROF_DESG"><br>
+        Contact: <input name="PROF_CONTACT"><br>
+
+        <h3>Declaration</h3>
+        Place: <input name="PLACE"><br>
+        Date: <input name="FINALDATE"><br>
+        Signature: <input name="SIGN"><br><br>
+
+        <button type="submit">Generate PDF</button>
+    </form>
+</div>
+</body>
+</html>
